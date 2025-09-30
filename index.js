@@ -251,7 +251,7 @@
     setupConnector = function(callBack) {
         var apiOpts = {
             'url': document.getElementById('url').value,
-            'user':document.getElementById('user').value,
+            'username':document.getElementById('user').value,
             'password':document.getElementById('password').value
         };
 		
